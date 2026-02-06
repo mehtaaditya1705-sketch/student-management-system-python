@@ -1,0 +1,4 @@
+aditya,90
+aryan,87
+mayank,88
+ritesh,150
